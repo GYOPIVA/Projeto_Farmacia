@@ -5,7 +5,7 @@ Sistema desktop para uma farmácia, desenvolvido em **Java** com banco de dados 
 - **Administrador:** gerencia os produtos e consulta o relatório de vendas.
 - **Totem de vendas:** autoatendimento onde o cliente se identifica pelo CPF, escolhe os medicamentos e finaliza a compra.
 
-> Projeto acadêmico desenvolvido para a disciplina de **[Programação em Java]** do curso de **Análise e Desenvolvimento de Sistemas**, na **[Faculdade Flamingo]**.
+> Projeto acadêmico desenvolvido para a disciplina de **Programação em Java** do curso de **Análise e Desenvolvimento de Sistemas**, na **Faculdade Flamingo**.
 
 ---
 
@@ -359,8 +359,8 @@ Este projeto tem finalidade acadêmica. Pontos que seriam tratados em um sistema
 
 ## 👤 Autor
 
-**[Giovany Piveta]**
-Estudante de Análise e Desenvolvimento de Sistemas — [Faculdade Flamingo]
+**Giovany Piveta**
+Estudante de Análise e Desenvolvimento de Sistemas — Faculdade Flamingo
 
 - GitHub: [github.com/seu-usuario](https://github.com/GYOPIVA)
 - LinkedIn: [linkedin.com/in/seu-perfil](https://linkedin.com/in/giovany-piveta)
